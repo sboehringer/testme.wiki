@@ -1,3 +1,7 @@
+# Important note for this page
+
+**This is a manual copy of the project vignette. Please change the vignette in the package source directly. This content might be outdated compared to the package (updated to 0.9-2)**
+
 # Purpose of the package
 
 This package is meant to rapidly develop unit (or integration) tests for your personal library. The author maintains a set of R-scirpts that he re-uses across projects. It is important that the meaning of functions does not change over time so that old analyses can be repeated even with the latest version of the scripts.

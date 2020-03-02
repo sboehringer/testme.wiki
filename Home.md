@@ -2,7 +2,6 @@
 
 **This is a manual copy of the project vignette. Please change the vignette in the package source directly. This content might be outdated compared to the package (updated to 1.2-2)**
 
-
 # Purpose of the package
 
 This package is meant to rapidly develop unit (or integration) tests for your personal library. For example, you might maintain a set of R-scripts that are re-used across projects. It is important that the meaning of functions does not change over time so that old analyses can be repeated even with the latest version of the scripts.
@@ -128,10 +127,6 @@ Instead of printing our checks, we assign the results to a variable `Td` where `
 	library('testme');
 	testmeEnvInit(tempdir());
 	runTestFunction('to.col_test');
-```
-
-```
-## Error in get(testName): object 'to.col_test' not found
 ```
 
 The second line initializes the testing environment (this will not be required later). As we have not provided `testme` with what to expect, expectations are created during the first run. The `expectationsFolder` argument to `testmeEnvInit` specifies where to store the expectations. An output similar to the following is expected:
